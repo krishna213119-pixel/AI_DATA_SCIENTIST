@@ -46,7 +46,7 @@ Built with **Streamlit** and deployed on **Streamlit Cloud**.
 🔗 Live Demo:
 
 ```
-
+https://aidatascientist-bmt3yu4aenup39uwsq5ypp.streamlit.app/
 ```
 
 ---
