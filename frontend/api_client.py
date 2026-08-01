@@ -1,7 +1,7 @@
 import requests
 
 
-API_URL = "https://ai-data-scientist-gx5i.onrender.com"
+API_URL = "https://ai-data-scientist-gx5i.onrender.com/api/analyze"
 
 
 def analyze_dataset(
